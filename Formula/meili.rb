@@ -3,8 +3,8 @@
 class Meili < Formula
   desc "Command-line tool for Meilisearch and Meilisearch Cloud"
   homepage "https://github.com/meilisearch/cli"
-  url "https://registry.npmjs.org/@meilisearch/cli/-/cli-0.6.0.tgz"
-  sha256 "b878a2f631b8b1fbfa4436572c2b65a7ead9fcd7f4a36b008a0b6b4ffd0f1ddc"
+  url "https://registry.npmjs.org/@meilisearch/cli/-/cli-0.6.1.tgz"
+  sha256 "54361795cbd8924541c4b1c0b777c6931243e0d74eaad9919f23a63283a45c2e"
   license "MIT"
 
   depends_on "node"
